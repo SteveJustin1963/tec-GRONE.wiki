@@ -1,4 +1,4 @@
-Welcome to the tec-DRONE-G wiki!
+Welcome to the tec-GRONE wiki!
 
 ## Title
 
